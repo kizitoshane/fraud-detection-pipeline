@@ -1,0 +1,98 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+env/
+.env
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+*.xml
+
+# Spark checkpoints & warehouse
+/tmp/spark_checkpoints/
+spark-warehouse/
+derby.log
+metastore_db/
+
+# MLflow artifacts
+mlruns/
+mlartifacts/
+
+# Model artifacts
+models/*.pkl
+models/*.joblib
+models/*.json
+models/*.xgb
+!models/.gitkeep
+
+# Docker volumes (data dirs)
+docker/postgres_data/
+docker/grafana_data/
+docker/prometheus_data/
+docker/airflow_logs/
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+*.pem
+*.key
+secrets/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Data files
+data/
+*.csv
+*.parquet
+*.json.gz
+!tests/fixtures/*
+
+# Great Expectations
+great_expectations/uncommitted/
+
+# OS
+Thumbs.db
+.DS_Store
